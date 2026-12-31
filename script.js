@@ -17,13 +17,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
     animatedElements.forEach(el => observer.observe(el));
     
-    // Smooth scrolling for navigation links
+    // Smooth scrolling for in-page navigation links only
     document.querySelectorAll('nav a').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            const targetId = this.getAttribute('href').substring(1);
+            const href = this.getAttribute('href');
+            if (!href || !href.startsWith('#')) return;
+            const targetId = href.substring(1);
             const targetEl = document.getElementById(targetId);
-            if(targetEl) {
+            if (targetEl) {
+                e.preventDefault();
                 window.scrollTo({
                     top: targetEl.offsetTop,
                     behavior: 'smooth'

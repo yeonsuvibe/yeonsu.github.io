@@ -10,10 +10,13 @@
   :root{--wall:#f4f1ea;--ink:#16150f;--soft:#4a463c;--crimson:#7d6236;--hair:rgba(22,21,15,.18)}
   *{margin:0;padding:0;box-sizing:border-box}
   body{background:var(--wall);color:var(--ink);
-       font-family:'Jost','Helvetica Neue',sans-serif;-webkit-font-smoothing:antialiased}
+       font-family:'Jost','Helvetica Neue',sans-serif;-webkit-font-smoothing:antialiased;
+       overflow-wrap:break-word}
   h1,h2,.date,blockquote{font-family:'Cormorant Garamond',Georgia,serif}
   nav{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;justify-content:space-between;
-      align-items:center;padding:22px 38px;pointer-events:none;background:linear-gradient(var(--wall),transparent)}
+      align-items:center;padding:18px 38px;pointer-events:none;
+      background:rgba(244,241,234,.96);border-bottom:1px solid var(--hair);
+      backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
   nav *{pointer-events:auto}
   .brand{font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
   .links{display:flex;gap:26px}
@@ -49,8 +52,11 @@
   footer{border-top:1px solid var(--hair);padding:30px 38px 60px;text-align:center}
   footer a{font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);text-decoration:none}
   footer a:hover{color:var(--ink)}
-  @media (max-width:640px){nav{padding:18px 20px}.links{gap:14px}header,.honor,main{padding-left:20px;padding-right:20px}
-                           header{padding-top:120px}}
+  @media (max-width:640px){nav{padding:16px 20px;flex-direction:column;align-items:flex-start;gap:10px}
+                           .links{flex-wrap:wrap;gap:10px 14px}
+                           header,.honor,main{padding-left:20px;padding-right:20px}
+                           header{padding-top:140px}}
+  @media (max-width:420px){header{padding-top:158px}}
 </style>
 </head>
 <body>
@@ -216,7 +222,7 @@
     <img src="https://cdn.heraldinsight.co.kr/news/photo/202511/5907_11102_4131.jpg" alt="Exhibition view — photo by the author" loading="lazy">
     <figcaption>Exhibition view · photograph by YEONSU AHN</figcaption>
   </figure>
-  <div class="tags"><span class="tag">MMCA Seoul</span><span class="tag">Korean modern art</span><span class="tag">10 clippings</span></div>
+  <div class="tags"><span class="tag">MMCA Seoul</span><span class="tag">Korean modern art</span><span class="tag">11 clippings</span></div>
   <a class="source" href="https://www.heraldinsight.co.kr/news/articleView.html?idxno=5907" target="_blank" rel="noopener">Read the original at Herald Insight →</a>
 </article>
 

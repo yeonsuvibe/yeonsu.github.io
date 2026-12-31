@@ -23,8 +23,9 @@
   :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
   nav{position:fixed;top:0;left:0;right:0;z-index:9;display:flex;justify-content:space-between;
-      align-items:center;gap:18px;padding:22px 38px;pointer-events:none;
-      background:linear-gradient(var(--wall) 55%,rgba(244,241,234,0))}
+      align-items:center;gap:18px;padding:18px 38px;pointer-events:none;
+      background:rgba(244,241,234,.96);border-bottom:1px solid var(--rule);
+      backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
   nav *{pointer-events:auto}
   .brand{font-size:1.05rem;letter-spacing:.42em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
   .links{display:flex;gap:24px;flex-wrap:wrap}
@@ -93,10 +94,19 @@
   @media (max-width:640px){
     nav{padding:16px 20px;flex-direction:column;align-items:flex-start;gap:10px}
     .links{gap:14px}
-    header{padding:130px 20px 30px}
+    header{padding:146px 20px 30px}
     main{padding:10px 20px 90px}
     .record{padding:22px 20px}
-    .ledger td:last-child{display:none}
+    .ledger thead{display:none}
+    .ledger tbody,.ledger tr,.ledger td{display:block;width:100%}
+    .ledger tr{padding:12px 0;border-bottom:1px solid var(--rule)}
+    .ledger tr:last-child{border-bottom:0}
+    .ledger td{padding:2px 0;border-bottom:0}
+    .ledger td:first-child{font-size:.72rem;letter-spacing:.08em;color:var(--accent);width:auto;white-space:normal}
+    .ledger td:last-child{font-size:.88rem;color:var(--soft)}
+  }
+  @media (max-width:420px){
+    header{padding-top:174px}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -200,7 +210,7 @@
       <li><span class="yr">2025</span><span><b>International Society Research and Analysis</b> &mdash; essay competition, Grand Prize</span></li>
     </ul>
     <ul class="list">
-      <li><span class="yr">2025</span><span><b>Herald Student Reporters</b> &mdash; winner, 30th term</span></li>
+      <li><span class="yr">2026</span><span><b>Herald Student Reporters</b> &mdash; winner, 30th term</span></li>
       <li><span class="yr">2025</span><span><b>Business Black Box</b> &mdash; 3rd place</span></li>
       <li><span class="yr">2025</span><span><b>Outstanding Talent Award in the Humanities</b></span></li>
       <li><span class="yr">2025</span><span><b>Academic Excellence Award</b> &mdash; Music and Theater I</span></li>

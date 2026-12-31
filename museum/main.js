@@ -97,6 +97,9 @@ document.getElementById('startBtn').addEventListener('click', (e) => {
   e.stopPropagation();
   hud.intro.classList.add('gone');
 });
+if (hud.caption) {
+  hud.caption.addEventListener('click', () => hud.caption.classList.toggle('open'));
+}
 
 /* ---------------- loop ---------------- */
 

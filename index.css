@@ -509,16 +509,24 @@ footer {
     .timeline::before { left: 30px; }
     .timeline-item { width: 100%; padding-left: 70px; padding-right: 0; text-align: left !important; }
     .timeline-item:nth-child(even), .timeline-item:nth-child(odd) { left: 0; }
-    .timeline-item::after { left: 24px !important; }
+    .timeline-item::after { left: 26px !important; }
     .timeline-overlay { opacity: 1; transform: translateY(0); }
     .date { color: var(--ink); }
     .location { color: var(--ink-soft); }
 }
 
+@media screen and (max-width: 760px) {
+    nav { padding: 14px 20px; flex-direction: column; align-items: flex-start; gap: 10px; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 10px 18px; }
+    nav ul li a { font-size: 0.62rem; letter-spacing: 0.18em; }
+    .section { padding: 164px 5% 80px; }
+}
+
 @media screen and (max-width: 600px) {
-    nav ul { display: none; }
     .hero h1 { font-size: 3.4rem; }
-    .section { padding: 90px 5%; }
+    .timeline::before { left: 14px; }
+    .timeline-item { padding-left: 34px; }
+    .timeline-item::after { left: 10px !important; }
 }
 
 /* 3D museum entry — a brass plaque on the dark wall */
