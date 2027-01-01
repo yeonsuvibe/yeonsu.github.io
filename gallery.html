@@ -386,7 +386,7 @@ two plates came out 4-10px taller than the viewport, so the type tightens once m
   padding:clamp(40px,7vh,80px) 0;border-bottom:1px solid var(--line);
   height:100svh;box-sizing:border-box;align-content:center;
   opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform 1s var(--ease)}
-.clip:last-child{border-bottom:0;padding-bottom:0}
+.clip:last-child{border-bottom:0}
 .clip:nth-child(even) .clip-media{order:2}
 .clip.in{opacity:1;transform:none}
 .clip-media{overflow:hidden;background:var(--sand-2);aspect-ratio:4/3}
@@ -508,12 +508,6 @@ two plates came out 4-10px taller than the viewport, so the type tightens once m
 .sec-head.page-snap{min-height:100svh;margin:0;display:flex;align-items:center;
   border-bottom:0;padding-bottom:clamp(28px,6vh,64px)}
 
-/* ---------- footer ---------- */
-footer{background:var(--espresso-2);color:var(--mute);padding:56px 6vw 44px;border-top:1px solid var(--line-d)}
-.f-top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;align-items:baseline}
-.f-brand{font-family:var(--serif);font-size:1.1rem;letter-spacing:.34em;text-transform:uppercase;color:var(--sand)}
-.f-note{font-size:.68rem;line-height:1.9;letter-spacing:.04em;max-width:52ch}
-.f-note a{color:#a9aebb;border-bottom:1px solid rgba(169,174,187,.4)}
 </style>
 </head>
 <body id="top">
@@ -1404,15 +1398,6 @@ footer{background:var(--espresso-2);color:var(--mute);padding:56px 6vw 44px;bord
   </div>
 </section>
 
-<footer>
-  <div class="f-top">
-    <div class="f-brand">YEONSU AHN</div>
-    <div class="f-note">
-      One page, no 3D. The gallery opens on the whole body of work at once, then advances one
-      plate at a time.
-    </div>
-  </div>
-</footer>
 
 <script>
 (function(){
