@@ -4,7 +4,7 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23f4f1ea'/%3E%3Crect x='3' y='3' width='10' height='10' fill='none' stroke='%2316150f'/%3E%3C/svg%3E"/>
-<title>Extracurricular · Patent &amp; Activities — YEONSU AHN</title>
+<title>Extracurricular · Patent, Research &amp; Activities — YEONSU AHN</title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
   :root{
@@ -55,9 +55,16 @@
   .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));
          gap:18px 26px;border-top:1px solid var(--rule);padding-top:20px}
   .fact dt{font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--faint);margin-bottom:5px}
-  .fact dd{font-family:var(--serif);font-size:1.12rem;line-height:1.35;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:'lnum' 1,'tnum' 1}
+  .fact dd{font-family:var(--serif);font-size:1.12rem;line-height:1.35;font-variant-numeric:lining-nums tabular-nums;font-feature-settings:'lnum' 1,'tnum' 1;overflow-wrap:anywhere}
+  .fact dd a{text-decoration:none;border-bottom:1px solid rgba(125,98,54,.45);transition:color .25s,border-color .25s}
+  .fact dd a:hover{color:var(--accent);border-bottom-color:var(--accent)}
   .note-line{margin-top:20px;padding-top:16px;border-top:1px dashed var(--rule-strong);
              font-size:.86rem;line-height:1.75;color:var(--soft)}
+  .actions{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:18px}
+  .paper-link{display:inline-flex;align-items:center;gap:.45rem;font-size:.64rem;letter-spacing:.24em;
+              text-transform:uppercase;color:var(--accent);text-decoration:none;
+              border-bottom:1px solid rgba(125,98,54,.45);padding-bottom:3px;transition:color .25s,border-color .25s}
+  .paper-link:hover{color:var(--ink);border-bottom-color:var(--accent)}
 
   /* ---- activity ledger: hairlines, not cards ---- */
   .ledger{width:100%;border-collapse:collapse;font-size:.94rem}
@@ -124,8 +131,8 @@
 </nav>
 
 <header>
-  <h1>Patent &amp; Extracurricular Record</h1>
-  <p class="lede">A medical-device patent application born from personal design research, alongside four years of leadership, tutoring, studio practice, and journalism.</p>
+  <h1>Patent, Research &amp; Extracurricular Record</h1>
+  <p class="lede">A medical-device patent application and published student paper born from personal design research, alongside four years of leadership, tutoring, studio practice, and journalism.</p>
   <p class="lede">Cheongshim International Academy (CSIA) &middot; Grade 12 &middot; 2023 &mdash; 2026</p>
 </header>
 
@@ -147,6 +154,30 @@
     </dl>
 
     <p class="note-line">Developed from <b>EMMA Spinal Brace</b>, a patient-customized, lattice-structured 3D-printed lumbar orthosis designed during spinal recovery in 2023 to pair targeted structural support with variable ventilation. Status: Patent Pending (KIPO Application No. 10-2026-0194336).</p>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Published research</h2>
+  <p class="sub">Oxford Journal of Student Scholarship &middot; Vol. 13, Issue 5</p>
+
+  <div class="record">
+    <h3>Design and Prototyping of a Passive Spinal Brace with Modeled Nonlinear Resistance</h3>
+
+    <dl class="facts">
+      <div class="fact"><dt>Publication date</dt><dd>Nov 21, 2026</dd></div>
+      <div class="fact"><dt>Author</dt><dd>YEONSU AHN &middot; Grade 12</dd></div>
+      <div class="fact"><dt>DOI</dt><dd><a href="https://doi.org/10.65161/recdNyEvYuBJEL3SG" target="_blank" rel="noopener">10.65161/recdNyEvYuBJEL3SG</a></dd></div>
+      <div class="fact"><dt>Journal</dt><dd>Oxford JSS &middot; Vol. 13, Issue 5</dd></div>
+    </dl>
+
+    <p class="note-line">Combines documented 3D-printed prototyping of <b>EMMA v1</b> (PETG gyroid-infill posterior core, lateral panels, and S-shaped TPU 95A elastic ribs) with mathematical modeling of a thresholded nonlinear torque-angle resistance profile—reducing modeled initial stiffness by 40.0–72.7% and loading work by 22.2–40.4% relative to terminally matched linear profiles.</p>
+
+    <div class="actions">
+      <a class="paper-link" href="https://www.oxfordjss.org/nov-2026-vol-13-issue-5/design-and-prototyping-of-a-passive-spinal-brace-with-modeled-nonlinear-resistance" target="_blank" rel="noopener">Read paper at Oxford JSS &rarr;</a>
+      <a class="paper-link" href="https://doi.org/10.65161/recdNyEvYuBJEL3SG" target="_blank" rel="noopener">DOI record &rarr;</a>
+      <a class="paper-link" href="https://www.oxfordjss.org/_files/ugd/a9c49e_affe02eb643d4daba6e7ac0aeb35ac4e.pdf" target="_blank" rel="noopener">Full PDF &rarr;</a>
+    </div>
   </div>
 </section>
 
@@ -189,7 +220,7 @@
       <li><span class="yr">4 yrs</span><span><b>EMREI</b> &mdash; web designer and illustrator, earning $600 a month.</span></li>
       <li><span class="yr">2025&ndash;2026</span><span><b>The Herald Student Reporters</b> &mdash; 28th &amp; 30th terms (Aug 2025&ndash;Sep 2026); published 12 art exhibition reviews. See <a href="articles.html" style="border-bottom:1px solid var(--accent);text-decoration:none">Journalism</a>.</span></li>
       <li><span class="yr">2024</span><span><b>ETOCS</b> &mdash; member.</span></li>
-      <li><span class="yr">2023</span><span><b>EMMA Spinal Brace</b> &mdash; 3D-printed lattice lumbar orthosis designed during recovery; basis of the 2026 KIPO patent application.</span></li>
+      <li><span class="yr">2023</span><span><b>EMMA Spinal Brace</b> &mdash; 3D-printed lattice lumbar orthosis designed during recovery; basis of the 2026 KIPO patent application and <a href="https://www.oxfordjss.org/nov-2026-vol-13-issue-5/design-and-prototyping-of-a-passive-spinal-brace-with-modeled-nonlinear-resistance" target="_blank" rel="noopener" style="border-bottom:1px solid var(--accent);text-decoration:none">Oxford JSS paper</a>.</span></li>
     </ul>
   </div>
 </section>

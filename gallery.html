@@ -508,6 +508,69 @@ two plates came out 4-10px taller than the viewport, so the type tightens once m
 .sec-head.page-snap{min-height:100svh;margin:0;display:flex;align-items:center;
   border-bottom:0;padding-bottom:clamp(28px,6vh,64px)}
 
+/* ---------- 5. patent, research & extracurricular ---------- */
+.ec-sec{background:var(--sand-2);color:var(--ink);padding:0 6vw clamp(64px,10vh,120px)}
+.ec-wrap{max-width:1040px;margin:0 auto}
+.ec-block{padding-top:48px;margin-top:48px;border-top:1px solid var(--line)}
+.ec-block:first-child{margin-top:0;padding-top:0;border-top:0}
+.ec-block h3{margin:0 0 6px;font-family:var(--serif);font-weight:400;
+  font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:.02em;line-height:1.25;
+  font-variant-numeric:lining-nums}
+.ec-sub{margin:0 0 24px;font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;
+  color:var(--accent);font-weight:400}
+.ec-record{background:var(--paper);border:1px solid rgba(21,21,21,.22);padding:30px 32px}
+.ec-record h4{margin:0 0 10px;font-family:var(--serif);font-weight:500;
+  font-size:clamp(1.25rem,2.2vw,1.7rem);line-height:1.38;font-variant-numeric:lining-nums}
+.ec-ko,.ec-en{margin:0 0 22px;font-size:.92rem;line-height:1.75;color:var(--soft)}
+.ec-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));
+  gap:18px 26px;margin:0;border-top:1px solid var(--line);padding-top:20px}
+.ec-fact dt{font-size:.6rem;letter-spacing:.26em;text-transform:uppercase;color:var(--mute);margin-bottom:5px}
+.ec-fact dd{margin:0;font-family:var(--serif);font-size:1.12rem;line-height:1.35;
+  font-variant-numeric:lining-nums tabular-nums;font-feature-settings:'lnum' 1,'tnum' 1;overflow-wrap:anywhere}
+.ec-fact dd a{border-bottom:1px solid rgba(168,53,31,.4);transition:color .25s,border-color .25s}
+.ec-fact dd a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.ec-note{margin:20px 0 0;padding-top:16px;border-top:1px dashed rgba(21,21,21,.24);
+  font-size:.86rem;line-height:1.75;color:var(--soft)}
+.ec-actions{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:18px}
+.ec-link{display:inline-flex;align-items:center;gap:.45rem;font-size:.64rem;letter-spacing:.24em;
+  text-transform:uppercase;color:var(--accent);border-bottom:1px solid rgba(168,53,31,.4);
+  padding-bottom:3px;transition:border-color .25s}
+.ec-link:hover{border-bottom-color:var(--accent)}
+.ec-ledger{width:100%;border-collapse:collapse;font-size:.94rem}
+.ec-ledger caption{text-align:left;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;
+  color:var(--accent);padding-bottom:12px;font-weight:400}
+.ec-ledger th{text-align:left;font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--mute);font-weight:400;padding:0 12px 10px 0;border-bottom:1px solid rgba(21,21,21,.24)}
+.ec-ledger td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+.ec-ledger td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--soft);
+  font-size:.84rem;letter-spacing:.02em;width:1%}
+.ec-ledger td:last-child{color:var(--soft);font-size:.9rem}
+.ec-ledger tr:last-child td{border-bottom:0}
+.ec-ledger td b{font-weight:500;color:var(--ink)}
+.ec-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px 44px}
+.ec-list{list-style:none;margin:0;padding:0;font-size:.94rem}
+.ec-list li{padding:11px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;line-height:1.6}
+.ec-list li:last-child{border-bottom:0}
+.ec-list .yr{font-variant-numeric:tabular-nums;color:var(--soft);font-size:.84rem;flex:0 0 84px;white-space:nowrap}
+.ec-list a{border-bottom:1px solid var(--accent);padding-bottom:1px}
+.ec-list a:hover{color:var(--accent)}
+.ec-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.ec-chip{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);
+  border:1px solid var(--line);padding:6px 12px;font-variant-numeric:tabular-nums}
+.ec-chip b{font-weight:500;color:var(--ink);letter-spacing:.1em}
+.ec-cross{margin:26px 0 0;font-size:.92rem;line-height:1.8;color:var(--soft)}
+.ec-cross a{color:var(--ink);border-bottom:1px solid var(--accent);padding-bottom:2px}
+.ec-cross a:hover{color:var(--accent)}
+@media (max-width:640px){
+  .ec-record{padding:22px 20px}
+  .ec-ledger thead{display:none}
+  .ec-ledger tbody,.ec-ledger tr,.ec-ledger td{display:block;width:100%}
+  .ec-ledger tr{padding:12px 0;border-bottom:1px solid var(--line)}
+  .ec-ledger tr:last-child{border-bottom:0}
+  .ec-ledger td{padding:2px 0;border-bottom:0}
+  .ec-ledger td:first-child{font-size:.72rem;letter-spacing:.08em;color:var(--accent);width:auto;white-space:normal}
+  .ec-ledger td:last-child{font-size:.88rem;color:var(--soft)}
+}
 </style>
 </head>
 <body id="top">
@@ -520,7 +583,7 @@ two plates came out 4-10px taller than the viewport, so the type tightens once m
     <a href="#gallery" data-sec="gallery">Art Gallery</a>
     <a href="#journeys" data-sec="journeys">Cultural Journeys</a>
     <a href="#journalism" data-sec="journalism">Journalism</a>
-    <a href="ec.html" target="_top">Extracurricular</a>
+    <a href="#extracurricular" data-sec="extracurricular">Extracurricular</a>
   </nav>
 </header>
 
@@ -1408,6 +1471,135 @@ two plates came out 4-10px taller than the viewport, so the type tightens once m
   </div>
 </section>
 
+<!-- 5. patent, research & extracurricular -->
+<section class="ec-sec" id="extracurricular" data-theme="light">
+  <div class="sec-head page-snap">
+    <div>
+      <p class="kicker">Extracurricular</p>
+      <h2>Patent, Research &amp; Extracurricular Record</h2>
+    </div>
+    <p>A medical-device patent application and published student paper born from personal design research, alongside four years of leadership, tutoring, studio practice, and journalism (CSIA, 2023–2026).</p>
+  </div>
+
+  <div class="ec-wrap">
+    <div class="ec-block" id="patent">
+      <h3>Filed patent</h3>
+      <p class="ec-sub">Certificate of application &middot; Korean Intellectual Property Office</p>
+      <div class="ec-record">
+        <h4>Smart 3D-printed lumbar orthosis with variable ventilation, reflecting patient-customized body data and surgical history</h4>
+        <p class="ec-ko">환자 맞춤형 신체 데이터 및 수술 이력을 반영한 가변형 통풍 구조의 스마트 3D 프린팅 허리 보조기</p>
+        <dl class="ec-facts">
+          <div class="ec-fact"><dt>Application no.</dt><dd>10-2026-0194336</dd></div>
+          <div class="ec-fact"><dt>Filing date</dt><dd>Oct 11, 2026</dd></div>
+          <div class="ec-fact"><dt>Applicant / Inventor</dt><dd>YEONSU AHN</dd></div>
+          <div class="ec-fact"><dt>Certificate issued</dt><dd>Oct 29, 2026</dd></div>
+        </dl>
+        <p class="ec-note">Developed from <b>EMMA Spinal Brace</b>, a patient-customized, lattice-structured 3D-printed lumbar orthosis designed during spinal recovery in 2023 to pair targeted structural support with variable ventilation. Status: Patent Pending (KIPO Application No. 10-2026-0194336).</p>
+      </div>
+    </div>
+
+    <div class="ec-block" id="research">
+      <h3>Published research</h3>
+      <p class="ec-sub">Oxford Journal of Student Scholarship &middot; Vol. 13, Issue 5</p>
+      <div class="ec-record">
+        <h4>Design and Prototyping of a Passive Spinal Brace with Modeled Nonlinear Resistance</h4>
+        <dl class="ec-facts">
+          <div class="ec-fact"><dt>Publication date</dt><dd>Nov 21, 2026</dd></div>
+          <div class="ec-fact"><dt>Author</dt><dd>YEONSU AHN &middot; Grade 12</dd></div>
+          <div class="ec-fact"><dt>DOI</dt><dd><a href="https://doi.org/10.65161/recdNyEvYuBJEL3SG" target="_blank" rel="noopener">10.65161/recdNyEvYuBJEL3SG</a></dd></div>
+          <div class="ec-fact"><dt>Journal</dt><dd>Oxford JSS &middot; Vol. 13, Issue 5</dd></div>
+        </dl>
+        <p class="ec-note">Combines documented 3D-printed prototyping of <b>EMMA v1</b> (PETG gyroid-infill posterior core, lateral panels, and S-shaped TPU 95A elastic ribs) with mathematical modeling of a thresholded nonlinear torque-angle resistance profile—reducing modeled initial stiffness by 40.0–72.7% and loading work by 22.2–40.4% relative to terminally matched linear profiles.</p>
+        <div class="ec-actions">
+          <a class="ec-link" href="https://www.oxfordjss.org/nov-2026-vol-13-issue-5/design-and-prototyping-of-a-passive-spinal-brace-with-modeled-nonlinear-resistance" target="_blank" rel="noopener">Read paper at Oxford JSS &rarr;</a>
+          <a class="ec-link" href="https://doi.org/10.65161/recdNyEvYuBJEL3SG" target="_blank" rel="noopener">DOI record &rarr;</a>
+          <a class="ec-link" href="https://www.oxfordjss.org/_files/ugd/a9c49e_affe02eb643d4daba6e7ac0aeb35ac4e.pdf" target="_blank" rel="noopener">Full PDF &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ec-block" id="leadership">
+      <h3>Leadership &amp; service</h3>
+      <p class="ec-sub">Within school</p>
+      <table class="ec-ledger">
+        <caption>Role held, by years active</caption>
+        <thead><tr><th scope="col">Years</th><th scope="col">Organization</th><th scope="col">Role</th></tr></thead>
+        <tbody>
+          <tr><td>4 yrs</td><td><b>CSIAMUN</b></td><td>Head Chair of Crisis &middot; President of the Security Council</td></tr>
+          <tr><td>2023&ndash;</td><td><b>CSIAVANK</b></td><td>Head &mdash; ran a conference for 300+ students</td></tr>
+          <tr><td>2024&ndash;2025</td><td><b>Smart Eco Farm</b></td><td>Head of Web Designing Team</td></tr>
+          <tr><td>2024&ndash;2025</td><td><b>Football Team</b></td><td>Head Designer</td></tr>
+          <tr><td>4 yrs</td><td><b>Communication Department</b></td><td>Head of Design</td></tr>
+          <tr><td>4 yrs</td><td><b>Omid for Girls</b></td><td>World History tutor, 2 hrs weekly</td></tr>
+          <tr><td>2023&ndash;2025</td><td><b>Avengers</b></td><td>Leader &mdash; English-language book service</td></tr>
+          <tr><td>2023&ndash;2025</td><td><b>KNHBA</b></td><td>Signed an MOU with the basketball association and hosted a tournament</td></tr>
+          <tr><td>2023&ndash;2024</td><td><b>Peace Designer</b></td><td>Member &middot; UN Vienna Youth Conference</td></tr>
+          <tr><td>2023&ndash;2026</td><td><b>The Planning Department</b></td><td>Member</td></tr>
+          <tr><td>2023&ndash;2024</td><td><b>Drama Club &middot; Flag Corps</b></td><td>Staff member &middot; Leader</td></tr>
+          <tr><td>2023</td><td><b>SkyBlueTimes</b></td><td>Member &mdash; school newspaper</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="ec-block" id="studio">
+      <h3>Studio, work &amp; exhibitions</h3>
+      <p class="ec-sub">Beyond school</p>
+      <div class="ec-two">
+        <ul class="ec-list">
+          <li><span class="yr">2026</span><span><b>Cornell Pre-College Online Drawing</b> &mdash; completed with grade A, July 2026.</span></li>
+          <li><span class="yr">2026</span><span><b>Venice exhibition</b> &mdash; paintings on social issues shown in Venice.</span></li>
+          <li><span class="yr">2026</span><span><b>D-Paper</b> &mdash; art exhibition, raised $1,000.</span></li>
+          <li><span class="yr">2025&ndash;</span><span><b>Hope Library</b> &mdash; intern, illustrating Korean folktales.</span></li>
+        </ul>
+        <ul class="ec-list">
+          <li><span class="yr">4 yrs</span><span><b>EMREI</b> &mdash; web designer and illustrator, earning $600 a month.</span></li>
+          <li><span class="yr">2025&ndash;2026</span><span><b>The Herald Student Reporters</b> &mdash; 28th &amp; 30th terms (Aug 2025&ndash;Sep 2026); published 12 art exhibition reviews. See <a href="#journalism">Journalism</a>.</span></li>
+          <li><span class="yr">2024</span><span><b>ETOCS</b> &mdash; member.</span></li>
+          <li><span class="yr">2023</span><span><b>EMMA Spinal Brace</b> &mdash; 3D-printed lattice lumbar orthosis designed during recovery; basis of the 2026 KIPO patent application and <a href="https://www.oxfordjss.org/nov-2026-vol-13-issue-5/design-and-prototyping-of-a-passive-spinal-brace-with-modeled-nonlinear-resistance" target="_blank" rel="noopener">Oxford JSS paper</a>.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ec-block" id="awards">
+      <h3>Awards &amp; honors</h3>
+      <p class="ec-sub">Sixteen, 2023 &mdash; 2026</p>
+      <div class="ec-two">
+        <ul class="ec-list">
+          <li><span class="yr">2026</span><span><b>AP Scholar of Distinction</b></span></li>
+          <li><span class="yr">2026</span><span><b>Outstanding Talent Award in the Arts</b></span></li>
+          <li><span class="yr">2026</span><span><b>Outstanding Service Award</b></span></li>
+          <li><span class="yr">2026</span><span><b>CSIAMUN Crisis</b> &mdash; Best Delegate</span></li>
+          <li><span class="yr">2026</span><span><b>Academic Excellence Award</b> &mdash; AP Studio Art: Drawing II</span></li>
+          <li><span class="yr">2025</span><span><b>No Such Innocence</b> &mdash; shortlisted artist</span></li>
+          <li><span class="yr">2025</span><span><b>Korea Institute of Design Promotion Award</b></span></li>
+          <li><span class="yr">2025</span><span><b>International Society Research and Analysis</b> &mdash; essay competition, Grand Prize</span></li>
+        </ul>
+        <ul class="ec-list">
+          <li><span class="yr">2025&ndash;2026</span><span><b>The Herald Student Reporters</b> &mdash; Winner (30th term) &amp; Runner-up (28th term)</span></li>
+          <li><span class="yr">2025</span><span><b>Business Black Box</b> &mdash; 3rd place</span></li>
+          <li><span class="yr">2025</span><span><b>Outstanding Talent Award in the Humanities</b></span></li>
+          <li><span class="yr">2025</span><span><b>Academic Excellence Award</b> &mdash; Music and Theater I</span></li>
+          <li><span class="yr">2024</span><span><b>Sorodha International Art Competition</b> &mdash; 2nd place</span></li>
+          <li><span class="yr">2024</span><span><b>Outstanding Talent Award in Social Sciences</b></span></li>
+          <li><span class="yr">2023</span><span><b>TTbiz Bloomberg</b> &mdash; grand finalist</span></li>
+          <li><span class="yr">2023</span><span><b>CSIAMUN ECOSOC</b> &mdash; Honorable Mention</span></li>
+        </ul>
+      </div>
+
+      <div class="ec-chips">
+        <span class="ec-chip"><b>AP</b> Physics 1 &middot; 5</span>
+        <span class="ec-chip"><b>AP</b> Drawing &middot; 5</span>
+        <span class="ec-chip"><b>AP</b> World History &middot; 4</span>
+        <span class="ec-chip"><b>AP</b> Biology &middot; 4</span>
+        <span class="ec-chip"><b>AP</b> Calculus BC &middot; 4</span>
+        <span class="ec-chip"><b>AP</b> 2D Art &middot; 4</span>
+        <span class="ec-chip"><b>AP</b> Microeconomics &middot; 4</span>
+      </div>
+
+      <p class="ec-cross">All twelve published exhibition reviews behind the Herald honors are collected at <a href="#journalism">Journalism &mdash; The Herald Insight</a>.</p>
+    </div>
+  </div>
+</section>
 
 <script>
 (function(){
@@ -1450,7 +1642,7 @@ two plates came out 4-10px taller than the viewport, so the type tightens once m
   var platesRoot = document.getElementById('plates');
   var navLinks = [].slice.call(document.querySelectorAll('#nav a'));
 
-  document.querySelectorAll('#nav a[href^="#"], .brand a[href^="#"], .pl-back[href^="#"]').forEach(function(a){
+  document.querySelectorAll('#nav a[href^="#"], .brand a[href^="#"], .pl-back[href^="#"], .ec-sec a[href^="#"]').forEach(function(a){
     a.addEventListener('click', function(e){
       var href = a.getAttribute('href');
       if(!href || !href.startsWith('#')) return;
@@ -1470,7 +1662,8 @@ two plates came out 4-10px taller than the viewport, so the type tightens once m
     {el:document.getElementById('gallery'),   key:'gallery',    theme:'dark'},
     {el:document.getElementById('plates'),    key:'gallery',    theme:'dark'},
     {el:document.getElementById('journeys'),  key:'journeys',   theme:'light'},
-    {el:document.getElementById('journalism'),key:'journalism', theme:'light'}
+    {el:document.getElementById('journalism'),     key:'journalism',      theme:'light'},
+    {el:document.getElementById('extracurricular'),key:'extracurricular', theme:'light'}
   ];
 
   function frame(){
